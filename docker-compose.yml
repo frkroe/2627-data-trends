@@ -1,0 +1,93 @@
+# Docker services for the course.
+#
+# Days 1 and 2 run entirely in Google Colab, so no containers are needed.
+# Start only the services of the day you are working on:
+#
+#   docker compose --profile dia3 up -d        # Day 3: Mage (with dbt inside)
+#   docker compose --profile dia4 up -d        # Day 4: Qdrant + n8n
+#   docker compose --profile pgvector up -d    # Day 4 extra: PostgreSQL + pgvector + Adminer
+#   docker compose --profile all pull          # download everything (do this at home!)
+#   docker compose --profile all down          # stop everything
+#
+# All images are pinned to a fixed version so everybody gets exactly the same setup.
+
+services:
+  mage:
+    image: mageai/mageai:0.9.80
+    container_name: mage
+    profiles: ["dia3", "all"]
+    command: mage start novashop
+    ports:
+      - "6789:6789"   # Mage UI
+      - "8081:8081"   # dbt docs (dbt docs serve --port 8081)
+    environment:
+      ENV: dev
+    volumes:
+      - ./day_3_dbt_mage/novashop:/home/src/novashop
+      - ./data:/home/src/data
+      - ./checkpoints:/home/src/checkpoints
+      - ./lake:/home/src/lake
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:v1.19.2
+    container_name: qdrant
+    profiles: ["dia4", "all"]
+    ports:
+      - "6333:6333"   # REST API + dashboard (http://localhost:6333/dashboard)
+      - "6334:6334"   # gRPC
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    restart: unless-stopped
+
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:2.42.6
+    container_name: n8n
+    profiles: ["dia4", "all"]
+    ports:
+      - "5678:5678"   # n8n UI
+    environment:
+      GENERIC_TIMEZONE: Europe/Madrid
+      TZ: Europe/Madrid
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_PERSONALIZATION_ENABLED: "false"
+      N8N_RESTRICT_FILE_ACCESS_TO: /data   # n8n may only read files in /data
+    extra_hosts:
+      # lets n8n reach Ollama running natively on your laptop: http://host.docker.internal:11434
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./checkpoints:/data/checkpoints:ro
+      - ./lake:/data/lake:ro
+    restart: unless-stopped
+
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg17
+    container_name: postgres
+    profiles: ["pgvector", "all"]
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: novashop
+      POSTGRES_PASSWORD: novashop
+      POSTGRES_DB: novashop
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  adminer:
+    image: adminer:5.5.1
+    container_name: adminer
+    profiles: ["pgvector", "all"]
+    ports:
+      - "8080:8080"   # Adminer UI
+    environment:
+      ADMINER_DEFAULT_SERVER: postgres
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+volumes:
+  qdrant_storage:
+  n8n_data:
+  pg_data:

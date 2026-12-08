@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: "One row per order with its totals. Use `is_sold` to count only completed and shipped orders."
+    columns:
+      - name: order_id
+        description: "Primary key."
+        data_tests: [unique, not_null]
+      - name: order_total_eur
+        description: "Sum of all order lines in euros."
+
+  - name: dim_customers
+    description: "One row per customer with lifetime metrics."
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+      - name: lifetime_value_eur
+        description: "Revenue of all sold orders of the customer."
+
+  - name: dim_products
+    description: "One row per product with sales and review metrics."
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+
+  - name: mart_monthly_revenue
+    description: "Revenue per month and category. The answer to the CEO's favourite question."
+
+  - name: reviews_enriched
+    description: "Reviews with product and customer context. Input for semantic search on Day 4."
+    columns:
+      - name: review_id
+        data_tests: [unique, not_null]

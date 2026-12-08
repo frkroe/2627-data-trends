@@ -1,0 +1,53 @@
+{
+  "id": "NovaShopChatStrt",
+  "name": "02 · NovaShop review chatbot (start)",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "de6b42df-a048-588a-8e7d-5876dbe65c53",
+      "name": "When chat message received",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "09e13708-f400-5083-a5c2-51dd1ab4e225"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are NovaShop's customer-experience assistant. Answer questions about customer reviews. ALWAYS use the tool customer_reviews to find relevant reviews before answering, and answer ONLY from them. Group similar complaints, mention products and categories, and say when the reviews do not contain the answer. IMPORTANT: always reply in the same language as the user's last message (English question → English answer, Spanish question → Spanish answer), even if the reviews are in another language."
+        }
+      },
+      "id": "fe4c6089-0f30-56a1-8768-4001aecf55ee",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        260,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "active": false
+}

@@ -1,0 +1,15 @@
+version: 2
+
+# The silver layer from Day 2: one Parquet file per table.
+sources:
+  - name: silver
+    description: "Clean NovaShop data produced by Polars (Day 2)."
+    meta:
+      external_location: "/home/src/lake/silver/{name}.parquet"
+    tables:
+      - name: customers
+      - name: products
+      - name: orders
+      - name: order_items
+      - name: payments
+      - name: reviews

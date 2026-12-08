@@ -1,0 +1,16 @@
+name: novashop_dbt
+version: "1.0.0"
+profile: novashop_dbt
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  novashop_dbt:
+    staging:
+      +materialized: ___       # Exercise 1: staging models are views
+    marts:
+      +materialized: external  # dbt-duckdb: a table written as a Parquet file in lake/gold/

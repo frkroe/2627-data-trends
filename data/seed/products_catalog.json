@@ -1,0 +1,57 @@
+[
+  {"product_id": "P001", "name": "Nova X2 Wireless Earbuds", "category": "Electronics", "brand": "Nova Audio", "price_eur": 59.90, "description": "True wireless earbuds with active noise cancelling, 24-hour battery with the charging case and IPX4 splash resistance. Ideal for commuting and calls."},
+  {"product_id": "P002", "name": "Lumen 4K Action Camera", "category": "Electronics", "brand": "Lumen", "price_eur": 149.00, "description": "Compact 4K action camera with image stabilisation, waterproof housing up to 30 m and Wi-Fi app control."},
+  {"product_id": "P003", "name": "VoltGo 20000 mAh Power Bank", "category": "Electronics", "brand": "VoltGo", "price_eur": 34.50, "description": "High-capacity power bank with 65 W USB-C fast charging that can charge a laptop. A small display shows the remaining charge."},
+  {"product_id": "P004", "name": "Pulse Fit Smartwatch", "category": "Electronics", "brand": "Pulse", "price_eur": 129.00, "description": "Fitness smartwatch with GPS, heart-rate and sleep tracking, 7-day battery and phone notifications."},
+  {"product_id": "P005", "name": "EchoMini Bluetooth Speaker", "category": "Electronics", "brand": "Echo Sound", "price_eur": 39.99, "description": "Portable Bluetooth speaker with 360-degree sound, 12-hour battery and a strap to hang it in the shower or tent."},
+  {"product_id": "P006", "name": "KeyPro Mechanical Keyboard", "category": "Electronics", "brand": "KeyPro", "price_eur": 89.00, "description": "Compact 75% mechanical keyboard with hot-swappable switches, RGB backlight and a USB-C cable."},
+
+  {"product_id": "P007", "name": "BrewMaster Espresso Machine", "category": "Home & Kitchen", "brand": "BrewMaster", "price_eur": 199.00, "description": "15-bar espresso machine with milk frother and a removable 1.5 L water tank. Heats up in 40 seconds."},
+  {"product_id": "P008", "name": "AirCrisp 5L Air Fryer", "category": "Home & Kitchen", "brand": "AirCrisp", "price_eur": 79.90, "description": "5-litre air fryer with 8 presets and a dishwasher-safe basket. Cooks with up to 80% less oil."},
+  {"product_id": "P009", "name": "PureAir HEPA Purifier", "category": "Home & Kitchen", "brand": "PureAir", "price_eur": 119.00, "description": "Air purifier with a true HEPA filter for rooms up to 40 m2, quiet night mode and a filter-change indicator."},
+  {"product_id": "P010", "name": "ChefEdge Knife Set", "category": "Home & Kitchen", "brand": "ChefEdge", "price_eur": 64.00, "description": "Set of 5 stainless-steel kitchen knives in a wooden block: chef, bread, santoku, utility and paring knife."},
+  {"product_id": "P011", "name": "CozyNest Weighted Blanket", "category": "Home & Kitchen", "brand": "CozyNest", "price_eur": 69.00, "description": "7 kg weighted blanket with a breathable cotton cover, designed to help you relax and sleep better."},
+  {"product_id": "P012", "name": "SmartBulb Colour Pack", "category": "Home & Kitchen", "brand": "Lumen", "price_eur": 44.90, "description": "Pack of four Wi-Fi LED bulbs with 16 million colours, voice-assistant support and schedules from the app."},
+
+  {"product_id": "P013", "name": "TrailRunner GTX Shoes", "category": "Sports & Outdoors", "brand": "TrailRunner", "price_eur": 119.90, "description": "Waterproof trail-running shoes with aggressive grip and a cushioned midsole for long distances."},
+  {"product_id": "P014", "name": "AquaFlow Yoga Mat", "category": "Sports & Outdoors", "brand": "AquaFlow", "price_eur": 29.90, "description": "Non-slip 6 mm TPE yoga mat, lightweight, with a carrying strap."},
+  {"product_id": "P015", "name": "PeakPro 2-Person Tent", "category": "Sports & Outdoors", "brand": "PeakPro", "price_eur": 139.00, "description": "Lightweight 2.1 kg trekking tent for two people. Sets up in 5 minutes and is waterproof up to 3000 mm."},
+  {"product_id": "P016", "name": "HydroSteel Water Bottle 1L", "category": "Sports & Outdoors", "brand": "HydroSteel", "price_eur": 24.90, "description": "Insulated stainless-steel bottle that keeps drinks cold for 24 hours and hot for 12."},
+  {"product_id": "P017", "name": "FlexBand Resistance Set", "category": "Sports & Outdoors", "brand": "FlexBand", "price_eur": 19.90, "description": "Set of 5 resistance bands of different strengths with handles and a door anchor for home workouts."},
+  {"product_id": "P018", "name": "Velocity Road Helmet", "category": "Sports & Outdoors", "brand": "Velocity", "price_eur": 74.00, "description": "Road cycling helmet with MIPS protection, 18 ventilation channels and a rear LED light."},
+
+  {"product_id": "P019", "name": "Urban Denim Jacket", "category": "Fashion", "brand": "Urbana", "price_eur": 59.00, "description": "Classic denim jacket in organic cotton with a relaxed fit."},
+  {"product_id": "P020", "name": "CloudStep Sneakers", "category": "Fashion", "brand": "CloudStep", "price_eur": 79.00, "description": "Everyday sneakers with a memory-foam insole, available in white and black."},
+  {"product_id": "P021", "name": "Merino Wool Sweater", "category": "Fashion", "brand": "Urbana", "price_eur": 69.90, "description": "Soft merino wool crew-neck sweater, warm but light, machine washable on the wool cycle."},
+  {"product_id": "P022", "name": "StormShield Raincoat", "category": "Fashion", "brand": "StormShield", "price_eur": 89.00, "description": "Waterproof, breathable raincoat with taped seams and an adjustable hood."},
+  {"product_id": "P023", "name": "Leather Everyday Backpack", "category": "Fashion", "brand": "Cuero", "price_eur": 99.00, "description": "Leather backpack with a padded 15-inch laptop compartment and water-resistant lining."},
+  {"product_id": "P024", "name": "SunVista Polarised Sunglasses", "category": "Fashion", "brand": "SunVista", "price_eur": 49.00, "description": "Polarised sunglasses with UV400 protection and a lightweight acetate frame."},
+
+  {"product_id": "P025", "name": "Data Pipelines in Practice", "category": "Books", "brand": "Orange Press", "price_eur": 39.90, "description": "Hands-on book about building reliable data pipelines with Python and SQL, from ingestion to orchestration."},
+  {"product_id": "P026", "name": "The Mediterranean Kitchen", "category": "Books", "brand": "Orange Press", "price_eur": 29.90, "description": "Cookbook with 120 recipes from Spain, Italy and Greece, with a photo of every dish."},
+  {"product_id": "P027", "name": "Midnight in Valencia", "category": "Books", "brand": "Turia Books", "price_eur": 18.90, "description": "Crime novel set in Valencia: a detective investigates a disappearance during Las Fallas."},
+  {"product_id": "P028", "name": "Learn SQL in 30 Days", "category": "Books", "brand": "Orange Press", "price_eur": 27.50, "description": "Beginner-friendly SQL guide with daily exercises and solutions."},
+  {"product_id": "P029", "name": "The Little Explorer Atlas", "category": "Books", "brand": "Turia Books", "price_eur": 22.00, "description": "Illustrated world atlas for children aged 6 to 10, with fun facts and stickers."},
+  {"product_id": "P030", "name": "Mindful Mornings", "category": "Books", "brand": "Turia Books", "price_eur": 16.90, "description": "Short daily reflections and habits to start the day calmly."},
+
+  {"product_id": "P031", "name": "MegaBuild Space Station", "category": "Toys & Games", "brand": "MegaBuild", "price_eur": 79.99, "description": "Building-brick set with 850 pieces to build a space station, including 4 astronaut figures. Ages 9 and up."},
+  {"product_id": "P032", "name": "Island Traders Board Game", "category": "Toys & Games", "brand": "Meeple House", "price_eur": 39.90, "description": "Strategy board game for 3 to 4 players about trading resources and building settlements. 60 to 90 minutes per game."},
+  {"product_id": "P033", "name": "RoboPup Coding Robot", "category": "Toys & Games", "brand": "RoboPup", "price_eur": 69.00, "description": "Programmable robot dog that teaches kids basic coding with an app and coloured cards."},
+  {"product_id": "P034", "name": "Wooden Puzzle Box Set", "category": "Toys & Games", "brand": "Meeple House", "price_eur": 24.90, "description": "Set of 6 wooden brain-teaser puzzles of increasing difficulty."},
+  {"product_id": "P035", "name": "SkyRacer RC Drone", "category": "Toys & Games", "brand": "SkyRacer", "price_eur": 89.00, "description": "Beginner drone with camera, altitude hold and one-key return. 15 minutes of flight time."},
+  {"product_id": "P036", "name": "Plush Dino Family", "category": "Toys & Games", "brand": "Softies", "price_eur": 29.90, "description": "Set of 3 soft plush dinosaurs, machine washable, suitable from birth."},
+
+  {"product_id": "P037", "name": "HydraGlow Face Serum", "category": "Beauty", "brand": "HydraGlow", "price_eur": 32.00, "description": "Hyaluronic-acid serum for daily hydration, fragrance-free and suitable for sensitive skin."},
+  {"product_id": "P038", "name": "SonicClean Electric Toothbrush", "category": "Beauty", "brand": "SonicClean", "price_eur": 54.90, "description": "Sonic toothbrush with 3 cleaning modes, a pressure sensor and a 30-day battery."},
+  {"product_id": "P039", "name": "SunGuard SPF50 Sunscreen", "category": "Beauty", "brand": "SunGuard", "price_eur": 18.50, "description": "Lightweight SPF50 sunscreen for face and body, water resistant, with no white cast."},
+  {"product_id": "P040", "name": "SilkPro Hair Dryer", "category": "Beauty", "brand": "SilkPro", "price_eur": 69.00, "description": "Ionic 2000 W hair dryer with diffuser and cool-shot button that reduces frizz."},
+  {"product_id": "P041", "name": "Botanica Shampoo Bar", "category": "Beauty", "brand": "Botanica", "price_eur": 11.90, "description": "Plastic-free solid shampoo bar with rosemary and argan oil. Lasts up to 80 washes."},
+  {"product_id": "P042", "name": "BeardCraft Trimmer Kit", "category": "Beauty", "brand": "BeardCraft", "price_eur": 44.00, "description": "Cordless beard trimmer with 20 length settings and a travel case."},
+
+  {"product_id": "P043", "name": "GreenThumb Raised Bed", "category": "Garden", "brand": "GreenThumb", "price_eur": 89.00, "description": "Cedar-wood raised garden bed (120 x 60 cm) for vegetables and herbs, easy to assemble."},
+  {"product_id": "P044", "name": "AquaDrip Irrigation Kit", "category": "Garden", "brand": "AquaDrip", "price_eur": 39.90, "description": "Drip irrigation kit for up to 30 plants with a timer and a 20 m hose."},
+  {"product_id": "P045", "name": "SolarGlow Garden Lights", "category": "Garden", "brand": "SolarGlow", "price_eur": 29.90, "description": "Pack of eight solar-powered LED path lights that switch on automatically at dusk."},
+  {"product_id": "P046", "name": "ProCut Pruning Shears", "category": "Garden", "brand": "ProCut", "price_eur": 22.50, "description": "Bypass pruning shears with SK5 steel blades and ergonomic non-slip handles."},
+  {"product_id": "P047", "name": "HerbStarter Seed Kit", "category": "Garden", "brand": "GreenThumb", "price_eur": 19.90, "description": "Seeds for 8 herbs (basil, mint, parsley and more) with biodegradable pots and soil discs."},
+  {"product_id": "P048", "name": "BreezeHammock with Stand", "category": "Garden", "brand": "Breeze", "price_eur": 129.00, "description": "Two-person cotton hammock with a steel stand, maximum load 200 kg."}
+]

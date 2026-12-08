@@ -1,0 +1,10 @@
+# Connection settings: dbt writes to a DuckDB database file in our lake.
+# The marts are also written as Parquet files to lake/gold/ (external_root).
+novashop_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /home/src/lake/gold/novashop.duckdb
+      external_root: /home/src/lake/gold
+      threads: 4

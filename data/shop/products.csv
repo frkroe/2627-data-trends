@@ -1,0 +1,49 @@
+product_id,product_name,category,brand,price_eur,description,is_discontinued
+P001,Nova X2 Wireless Earbuds,Electronics,Nova Audio,59.90,"True wireless earbuds with active noise cancelling, 24-hour battery with the charging case and IPX4 splash resistance. Ideal for commuting and calls.",false
+P002,Lumen 4K Action Camera,Electronics,Lumen,149.00,"Compact 4K action camera with image stabilisation, waterproof housing up to 30 m and Wi-Fi app control.",false
+P003,VoltGo 20000 mAh Power Bank,Electronics,VoltGo,34.50,High-capacity power bank with 65 W USB-C fast charging that can charge a laptop. A small display shows the remaining charge.,false
+P004,Pulse Fit Smartwatch,Electronics,Pulse,129.00,"Fitness smartwatch with GPS, heart-rate and sleep tracking, 7-day battery and phone notifications.",false
+P005,EchoMini Bluetooth Speaker,electronics ,Echo Sound,39.99,"Portable Bluetooth speaker with 360-degree sound, 12-hour battery and a strap to hang it in the shower or tent.",false
+P006,KeyPro Mechanical Keyboard,Electronics,KeyPro,89.00,"Compact 75% mechanical keyboard with hot-swappable switches, RGB backlight and a USB-C cable.",false
+P007,BrewMaster Espresso Machine,Home & Kitchen,BrewMaster,199.00,15-bar espresso machine with milk frother and a removable 1.5 L water tank. Heats up in 40 seconds.,false
+P008,AirCrisp 5L Air Fryer,Home & Kitchen,AirCrisp,79.90,5-litre air fryer with 8 presets and a dishwasher-safe basket. Cooks with up to 80% less oil.,false
+P009,PureAir HEPA Purifier,Home & Kitchen,PureAir,119.00,"Air purifier with a true HEPA filter for rooms up to 40 m2, quiet night mode and a filter-change indicator.",false
+P010,ChefEdge Knife Set,Home & Kitchen,ChefEdge,64.00,"Set of 5 stainless-steel kitchen knives in a wooden block: chef, bread, santoku, utility and paring knife.",false
+P011,CozyNest Weighted Blanket,Home & Kitchen,CozyNest,69.00,"7 kg weighted blanket with a breathable cotton cover, designed to help you relax and sleep better.",false
+P012,SmartBulb Colour Pack,Home & Kitchen,Lumen,44.90,"Pack of four Wi-Fi LED bulbs with 16 million colours, voice-assistant support and schedules from the app.",true
+P013,TrailRunner GTX Shoes,Sports & Outdoors,TrailRunner,119.90,Waterproof trail-running shoes with aggressive grip and a cushioned midsole for long distances.,false
+P014,AquaFlow Yoga Mat,Sports & Outdoors,AquaFlow,29.90,"Non-slip 6 mm TPE yoga mat, lightweight, with a carrying strap.",false
+P015,PeakPro 2-Person Tent,Sports & Outdoors,PeakPro,139.00,Lightweight 2.1 kg trekking tent for two people. Sets up in 5 minutes and is waterproof up to 3000 mm.,false
+P016,HydroSteel Water Bottle 1L,Sports & Outdoors,HydroSteel,24.90,Insulated stainless-steel bottle that keeps drinks cold for 24 hours and hot for 12.,false
+P017,FlexBand Resistance Set,Sports & Outdoors,FlexBand,19.90,Set of 5 resistance bands of different strengths with handles and a door anchor for home workouts.,false
+P018,Velocity Road Helmet,Sports & Outdoors,Velocity,74.00,"Road cycling helmet with MIPS protection, 18 ventilation channels and a rear LED light.",false
+P019,Urban Denim Jacket,Fashion,Urbana,59.00,Classic denim jacket in organic cotton with a relaxed fit.,false
+P020,CloudStep Sneakers,Fashion,CloudStep,79.00,"Everyday sneakers with a memory-foam insole, available in white and black.",false
+P021,Merino Wool Sweater,fashion ,Urbana,69.90,"Soft merino wool crew-neck sweater, warm but light, machine washable on the wool cycle.",false
+P022,StormShield Raincoat,Fashion,StormShield,89.00,"Waterproof, breathable raincoat with taped seams and an adjustable hood.",false
+P023,Leather Everyday Backpack,Fashion,Cuero,99.00,Leather backpack with a padded 15-inch laptop compartment and water-resistant lining.,false
+P024,SunVista Polarised Sunglasses,Fashion,SunVista,49.00,Polarised sunglasses with UV400 protection and a lightweight acetate frame.,false
+P025,Data Pipelines in Practice,Books,Orange Press,39.90,"Hands-on book about building reliable data pipelines with Python and SQL, from ingestion to orchestration.",false
+P026,The Mediterranean Kitchen,Books,Orange Press,29.90,"Cookbook with 120 recipes from Spain, Italy and Greece, with a photo of every dish.",false
+P027,Midnight in Valencia,Books,Turia Books,18.90,Crime novel set in Valencia: a detective investigates a disappearance during Las Fallas.,false
+P028,Learn SQL in 30 Days,Books,Orange Press,27.50,Beginner-friendly SQL guide with daily exercises and solutions.,false
+P029,The Little Explorer Atlas,Books,Turia Books,22.00,"Illustrated world atlas for children aged 6 to 10, with fun facts and stickers.",false
+P030,Mindful Mornings,Books,Turia Books,16.90,Short daily reflections and habits to start the day calmly.,false
+P031,MegaBuild Space Station,Toys & Games,MegaBuild,79.99,"Building-brick set with 850 pieces to build a space station, including 4 astronaut figures. Ages 9 and up.",false
+P032,Island Traders Board Game,Toys & Games,Meeple House,39.90,Strategy board game for 3 to 4 players about trading resources and building settlements. 60 to 90 minutes per game.,false
+P033,RoboPup Coding Robot,Toys & Games,RoboPup,69.00,Programmable robot dog that teaches kids basic coding with an app and coloured cards.,false
+P034,Wooden Puzzle Box Set,Toys & Games,Meeple House,24.90,Set of 6 wooden brain-teaser puzzles of increasing difficulty.,true
+P035,SkyRacer RC Drone,Toys & Games,SkyRacer,89.00,"Beginner drone with camera, altitude hold and one-key return. 15 minutes of flight time.",false
+P036,Plush Dino Family,Toys & Games,Softies,29.90,"Set of 3 soft plush dinosaurs, machine washable, suitable from birth.",false
+P037,HydraGlow Face Serum,Beauty,HydraGlow,32.00,"Hyaluronic-acid serum for daily hydration, fragrance-free and suitable for sensitive skin.",false
+P038,SonicClean Electric Toothbrush,Beauty,SonicClean,54.90,"Sonic toothbrush with 3 cleaning modes, a pressure sensor and a 30-day battery.",false
+P039,SunGuard SPF50 Sunscreen,Beauty,SunGuard,18.50,"Lightweight SPF50 sunscreen for face and body, water resistant, with no white cast.",false
+P040,SilkPro Hair Dryer,Beauty,SilkPro,69.00,Ionic 2000 W hair dryer with diffuser and cool-shot button that reduces frizz.,false
+P041,Botanica Shampoo Bar,Beauty,Botanica,11.90,Plastic-free solid shampoo bar with rosemary and argan oil. Lasts up to 80 washes.,false
+P042,BeardCraft Trimmer Kit,Beauty,BeardCraft,44.00,Cordless beard trimmer with 20 length settings and a travel case.,false
+P043,GreenThumb Raised Bed,Garden,GreenThumb,89.00,"Cedar-wood raised garden bed (120 x 60 cm) for vegetables and herbs, easy to assemble.",false
+P044,AquaDrip Irrigation Kit,Garden,AquaDrip,39.90,Drip irrigation kit for up to 30 plants with a timer and a 20 m hose.,false
+P045,SolarGlow Garden Lights,Garden,SolarGlow,29.90,Pack of eight solar-powered LED path lights that switch on automatically at dusk.,false
+P046,ProCut Pruning Shears,Garden,ProCut,22.50,Bypass pruning shears with SK5 steel blades and ergonomic non-slip handles.,false
+P047,HerbStarter Seed Kit,Garden,GreenThumb,19.90,"Seeds for 8 herbs (basil, mint, parsley and more) with biodegradable pots and soil discs.",false
+P048,BreezeHammock with Stand,Garden,Breeze,129.00,"Two-person cotton hammock with a steel stand, maximum load 200 kg.",false

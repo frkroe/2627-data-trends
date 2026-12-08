@@ -1,0 +1,43 @@
+version: 2
+
+# Exercise 3: tests and documentation for the staging models.
+models:
+  - name: stg_orders
+    description: "One row per NovaShop order (silver data, renamed)."
+    columns:
+      - name: order_id
+        description: "Primary key of the order."
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["completed", "shipped", "placed", "returned", "cancelled", "unknown"]
+
+  - name: stg_customers
+    description: "One row per customer."
+    columns:
+      - name: customer_id
+        description: "Primary key of the customer."
+        # Exercise 3: add the tests unique and not_null here (see stg_orders above)
+
+  - name: stg_order_items
+    description: "One row per product in an order."
+    columns:
+      - name: product_id
+        # Exercise 3: add not_null and a relationships test to stg_products.product_id
+
+  - name: stg_reviews
+    columns:
+      - name: rating
+        description: "Stars from 1 to 5."
+        # Exercise 3: add an accepted_values test: ratings 1 to 5 (numbers: quote: false)

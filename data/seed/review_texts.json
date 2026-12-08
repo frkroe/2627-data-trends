@@ -1,0 +1,103 @@
+{
+  "_comment": "Review templates used by generate_shop_data.py. {name} is replaced by the product name. 'Any' templates apply to every category.",
+  "Electronics": [
+    [5, "Great value", "Really happy with the {name}. Setup took two minutes with the app and it has worked perfectly since."],
+    [2, "Battery dies too fast", "The battery of the {name} lasts maybe half of what they advertise. After a month I have to charge it every day."],
+    [1, "Stopped working", "My {name} stopped turning on after three weeks. I want a replacement or a refund."],
+    [4, "Good but the app is clunky", "The hardware is solid, but the companion app for the {name} is slow and keeps asking me to log in again."],
+    [3, "Okay for the price", "The {name} does what it says, nothing special. The build quality feels a bit cheap."],
+    [2, "Bluetooth keeps disconnecting", "The connection of the {name} drops every few minutes when my phone is in my pocket. Very annoying."],
+    [5, "Perfect gift", "Bought the {name} as a birthday present for my brother and he loves it. Feels premium."],
+    [1, "Gets very hot", "The {name} gets really hot while charging. I am worried it is not safe."]
+  ],
+  "Home & Kitchen": [
+    [5, "Use it every day", "The {name} has become essential in our home. Easy to clean and looks great."],
+    [2, "Too noisy", "It works, but the {name} is so loud that we cannot use it early in the morning without waking everyone up."],
+    [4, "Good quality", "Solid build and does the job well. The instructions could be clearer, it took a while to understand all the settings."],
+    [1, "Arrived broken", "The {name} arrived with a cracked part. The box was clearly damaged during transport."],
+    [3, "Smaller than expected", "Works fine, but the {name} is smaller than it looks in the photos."],
+    [5, "Worth every euro", "Excellent product. I would buy the {name} again without hesitation."],
+    [2, "Failed after a few months", "I was happy at first, but after four months the {name} started failing. The warranty process is slow."],
+    [4, "Nice design", "Beautiful design and easy to use. I only wish the cable was longer."]
+  ],
+  "Sports & Outdoors": [
+    [5, "Perfect for my training", "I have used the {name} for three months of training and it is still like new. Highly recommended."],
+    [2, "Sizing is off", "The {name} runs small. I had to return it and order one size up."],
+    [4, "Comfortable and light", "Very comfortable and lighter than my previous one. A bit expensive though."],
+    [1, "Poor durability", "After only a few uses the {name} started to fall apart. Not built for real outdoor use."],
+    [5, "Great on the mountain", "Took the {name} on a weekend trip to the Pyrenees and it handled rain and mud with no problems."],
+    [3, "Does the job", "Average quality. Fine for occasional use, but I would not use the {name} for intense training."],
+    [4, "Good grip", "The grip is excellent, even on wet surfaces. Cleaning it is a bit of a hassle."],
+    [2, "Strong rubber smell", "The {name} had a strong chemical smell that took weeks to go away."]
+  ],
+  "Fashion": [
+    [5, "Fits perfectly", "The {name} fits perfectly and the material feels high quality. I got many compliments."],
+    [2, "Colour faded after washing", "After two washes the colour of the {name} has faded a lot. Disappointing."],
+    [3, "Runs large", "Nice style, but it runs large. Order one size smaller than usual."],
+    [1, "Seams came apart", "The seams of the {name} came apart after a week. Very poor quality for this price."],
+    [4, "Stylish and comfortable", "Looks great and is comfortable for the whole day. The fabric wrinkles a bit."],
+    [5, "Great for cold mornings", "Perfect for cold winter mornings, warm without being heavy."],
+    [2, "Not as in the photo", "The colour of the {name} is quite different from the photo on the website."],
+    [4, "Good everyday item", "I use the {name} almost every day and it is holding up well after three months."]
+  ],
+  "Books": [
+    [5, "Highly recommended", "{name} is one of the best books I have read this year. Clear, well written and fun."],
+    [4, "Very practical", "Lots of practical examples in {name}. Some chapters are a bit too short."],
+    [2, "Too basic", "I expected more depth. {name} only scratches the surface."],
+    [1, "Pages missing", "My copy of {name} had pages 120 to 136 missing. A printing error."],
+    [3, "Nice but overpriced", "Good content, but the price is high for such a short book."],
+    [5, "Lovely gift", "Gave {name} as a present and they loved it. Beautiful edition."],
+    [4, "Easy to follow", "{name} is easy to follow, even for beginners. I learned a lot."],
+    [2, "Damaged cover", "The cover was bent and the corners were damaged when it arrived."]
+  ],
+  "Toys & Games": [
+    [5, "Kids love it", "My kids have played with the {name} every day since Christmas. Hours of fun."],
+    [2, "Confusing instructions", "The instructions of the {name} are hard to follow. We needed a video tutorial to finish it."],
+    [1, "Pieces missing", "Several pieces were missing from the box of the {name}. Customer service has not answered yet."],
+    [4, "Educational and fun", "A great mix of learning and fun. Could be a bit cheaper."],
+    [3, "Breaks easily", "Nice idea, but some parts of the {name} broke within the first week."],
+    [5, "Great for the family", "We play with the {name} every weekend as a family. Easy rules and lots of laughs."],
+    [4, "Good materials", "The materials feel safe and solid. A bit pricey."],
+    [2, "Too difficult for the age", "The {name} was too difficult for my 8-year-old, even though the box says it is suitable."]
+  ],
+  "Beauty": [
+    [5, "My skin loves it", "After two weeks with the {name} my skin feels softer and less dry. No irritation at all."],
+    [1, "Allergic reaction", "I got red spots after using the {name} and stopped immediately. Be careful if you have sensitive skin."],
+    [4, "Works well", "The {name} does exactly what it promises. The packaging is not very practical."],
+    [3, "Nothing special", "It is fine, but I do not notice a big difference compared with cheaper products."],
+    [5, "Best purchase this year", "I bought a second {name} for my sister. Excellent quality."],
+    [2, "Too strong a smell", "The smell of the {name} is too strong for me and lasts all day."],
+    [4, "Good for travelling", "Compact and light, the {name} is perfect for travelling."],
+    [2, "Leaked in the package", "The {name} leaked inside the package and half of it was lost."]
+  ],
+  "Garden": [
+    [5, "Our garden looks great", "The {name} transformed our terrace. Easy to install and works perfectly."],
+    [2, "Not weather resistant", "After one winter outside the {name} is rusty and faded."],
+    [4, "Good value", "Good quality for the price. Assembly took longer than expected."],
+    [1, "Broke on first use", "The {name} broke the first time I used it. Cheap materials."],
+    [3, "Average", "It works, but I expected better quality from the photos."],
+    [5, "Great for beginners", "The {name} is perfect for someone starting a small urban garden on a balcony."],
+    [4, "Sturdy", "Feels sturdy and well made. The instructions were only in German and French."],
+    [2, "Missing screws", "Some screws were missing in the box of the {name}. I had to buy them at a hardware store."]
+  ],
+  "Any": [
+    [1, "Package never arrived", "The tracking says delivered, but I never received the package. Still waiting for a solution."],
+    [2, "Very late delivery", "The product is fine, but delivery took three weeks instead of the promised 48 hours."],
+    [5, "Fast delivery", "Arrived the next day and well packaged. Excellent service."],
+    [4, "Helpful customer service", "There was a problem with my order and customer service solved it in one day."],
+    [1, "Refund still pending", "I returned the item a month ago and I still have not received my refund."],
+    [3, "Wrong item sent", "They first sent the wrong colour, but the exchange was quick."],
+    [5, "Eco-friendly packaging", "I love that the packaging is plastic-free and recyclable."],
+    [2, "Charged twice", "I was charged twice for the same order. Customer service took two weeks to fix it."]
+  ],
+  "_extra_sentences": [
+    "Second time ordering from this shop.",
+    "Ordered it for my flat in {city}.",
+    "Would recommend it to friends.",
+    "Compared several options before buying this one.",
+    "Bought it during the Black Friday sale.",
+    "My partner chose it.",
+    "Not sure I would buy it again.",
+    "The price went down a week after I bought it."
+  ]
+}
