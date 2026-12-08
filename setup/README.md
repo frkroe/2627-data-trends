@@ -1,41 +1,30 @@
 # Setup guide
 
-The setup has **two parts**. Do part A now; part B comes after Day 2.
+The setup has **two parts**. Part A we do together in the first class; part B you do at home after Day 2.
 
 | Part | When | What | Time |
 |---|---|---|---|
-| **A** | **Before 16 December 2026** | Google Colab: everything for Days 1 and 2 | 10 minutes |
+| **A** | **Together in class, Day 1** | Google Colab: everything for Days 1 and 2. Just bring a Google account | 10 minutes |
 | **B** | **Christmas break, before 4 January 2027** | Docker, Git, VS Code, Ollama and a free Gemini key for Days 3 and 4 (15 GB free disk space) | 45–60 minutes, mostly waiting for downloads |
 
 Don't worry if you have never used Docker: on Day 2 we explain what it is and why we need it, and we show the commands in class. Then you install it at home.
 
 ---
 
-# Part A · Before the first class (10 minutes)
+# Part A · Google Colab (together in class, Day 1)
 
 On Days 1 and 2 **everything runs in Google Colab**, in your browser. You install nothing on your laptop.
 
-## A1 · Google account
+**The only thing to do before the first class:** have a Google account (a normal Gmail account works) and know its password. We set up Colab together at the start of Day 1.
 
-You need a Google account (a normal Gmail account works) to use Google Colab.
-
-## A2 · Test Google Colab
-
-1. Open this notebook in Colab: [setup/colab_check.ipynb](https://colab.research.google.com/github/frkroe/2627-data-trends/blob/main/setup/colab_check.ipynb)
-2. Click **Runtime → Run all**. Colab warns that the notebook was not written by Google: click **"Run anyway"**.
-3. Wait about 2 minutes. The last cell must print **🎉 Colab is ready!**
-4. **Take a screenshot** of the last cell and **send it to the teacher.**
-
-That's all for Days 1 and 2. ✅
-
-## How we open the exercises in class
+## How we open the exercises
 
 You'll do this at the start of each notebook:
 
 1. Open the course page: **https://github.com/frkroe/2627-data-trends** and go to the folder of the day (e.g. `day_1_ingestion_spark`).
 2. In the table, click the **Open in Colab** badge next to the notebook.
 3. Colab warns *"This notebook was not authored by Google"*: click **Run anyway**.
-4. **File → Save a copy in Drive**, so your answers are kept.
+4. **File → Save a copy in Drive**, so your answers are kept. Colab opens the copy in a **new tab**: keep working there and close the old tab.
 5. Run the first cell (**Setup**). It downloads the course data and installs the tools (about 1 minute).
 
 You don't need to download zip files, upload anything or install Git. Every notebook brings its own data.

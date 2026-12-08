@@ -3,7 +3,7 @@
 **UPV · Master in Artificial Intelligence & Big Data Analytics · 2026/2027**
 Teacher: Franzi Kröger (GFT Technologies)
 
-> 👉 **New here? Do [part A of the setup guide](setup/README.md) before the first class (10 minutes, only Google Colab).** Part B (Docker) follows during the Christmas break.
+> 👉 **Before the first class you only need a Google account** (e.g. Gmail). We set up Google Colab together in class. [Part B of the setup guide](setup/README.md) (Docker) follows during the Christmas break.
 
 ## The story of this course
 
