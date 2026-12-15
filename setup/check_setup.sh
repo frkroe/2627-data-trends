@@ -13,7 +13,7 @@ fail() { echo "  ❌ $1"; echo "     → $2"; FAIL=$((FAIL + 1)); }
 warn() { echo "  ⚠️  $1"; echo "     → $2"; WARN=$((WARN + 1)); }
 
 echo ""
-echo "State-of-the-art tools for big data — setup check"
+echo "Herramientas de última generación para BigData — setup check"
 echo "============================================================="
 echo "Date: $(date '+%Y-%m-%d %H:%M')   System: $(uname -s) $(uname -m)"
 echo ""

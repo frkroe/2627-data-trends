@@ -13,7 +13,7 @@ function Warn($msg, $fix) { Write-Host "  [WARN] $msg" -ForegroundColor Yellow; 
 function Has($cmd) { [bool](Get-Command $cmd -ErrorAction SilentlyContinue) }
 
 Write-Host ""
-Write-Host "State-of-the-art tools for big data - setup check"
+Write-Host "Herramientas de ultima generacion para BigData - setup check"
 Write-Host "============================================================="
 Write-Host ("Date: {0}   System: Windows {1}" -f (Get-Date -Format "yyyy-MM-dd HH:mm"), [Environment]::OSVersion.Version)
 Write-Host ""

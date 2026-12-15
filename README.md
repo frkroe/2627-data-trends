@@ -1,6 +1,6 @@
-# State-of-the-art tools for big data
+# Herramientas de última generación para BigData
 
-**UPV · Master in Artificial Intelligence & Big Data Analytics · 2026/2027**
+*State-of-the-art tools for big data* · **UPV · Master in Artificial Intelligence & Big Data Analytics · 2026/2027**
 Teacher: Franzi Kröger (GFT Technologies)
 
 > 👉 **Before the first class you only need a Google account** (e.g. Gmail). We set up Google Colab together in class. [Part B of the setup guide](setup/README.md) (Docker) follows during the Christmas break.
