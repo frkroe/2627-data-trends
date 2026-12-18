@@ -40,6 +40,8 @@ Every day starts where the previous day ended. If you missed something, the [`ch
 
 **Exercises:** ⭐ = core (everybody does these in class) · 🚀 = extra (for fast students or at home).
 
+**AI assistants** (Gemini in Colab, ChatGPT, Claude …) are allowed for syntax and error messages. Answer the questions in the notebooks yourself: the final assignment asks you to explain **why** you did each step.
+
 ## Repository structure
 
 ```
